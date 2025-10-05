@@ -61,6 +61,7 @@ public:
 		return password;
 	}
 	static string enterName() {
+
 		string name;
 		cout << "\nPlease Enter Your Name....\n";
 		getline(cin>>ws, name); // Use getline to read the entire line of input
